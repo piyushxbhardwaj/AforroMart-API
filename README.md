@@ -1,18 +1,39 @@
 # AforroMart API: Grocery Inventory and Order Management System
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Django](https://img.shields.io/badge/Django-5.x-green)
+![DRF](https://img.shields.io/badge/DRF-3.x-red)
+![Docker](https://img.shields.io/badge/Docker-Supported-blue)
+
 A production-ready Django REST Framework (DRF) backend for a grocery inventory and order management system, built using Django 5.x, PostgreSQL, Redis, Celery, and Docker.
+
+---
+
+## Architecture Diagram
+
+```text
+Client
+   |
+Django REST API
+   |
+-------------------------
+|           |           |
+Postgres   Redis     Celery
+(Database) (Cache)   (Worker)
+```
 
 ---
 
 ## Technical Stack
 - **Core Framework**: Django 5.x, Django REST Framework (DRF)
-- **Database**: PostgreSQL (main storage), SQLite (fallback for simplified local tests)
+- **Database**: PostgreSQL serves as the primary production database, while SQLite is used as a lightweight local development fallback.
 - **Caching & Broker**: Redis
 - **Background Tasks**: Celery & Celery Beat
 - **Documentation**: drf-spectacular (OpenAPI 3.0 / Swagger / Redoc)
 - **Environment Management**: django-environ
 - **Containerization**: Docker & Docker Compose
 - **Mock Data Seeding**: Faker
+
 
 ---
 
