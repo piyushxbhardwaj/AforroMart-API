@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django database fallback
+db.sqlite3
+
+# Environment configurations
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python test cache & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and IDE environments
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
